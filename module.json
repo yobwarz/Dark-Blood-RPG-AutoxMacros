@@ -5,7 +5,11 @@
   "version": "0.1.0",
   "authors": [
     {
-      "name": "Yob Warz — Sangue Escuro RPG"
+      "name": "Yob Warz",
+      "url": "https://github.com/yobwarz",
+      "email": "torredomagoy1@gmail.com",
+      "patreon": "https://www.patreon.com/c/EntrePlanos",
+      "discord": "yobwarz#2320"
     }
   ],
   "compatibility": {
