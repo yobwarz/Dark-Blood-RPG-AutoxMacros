@@ -2,7 +2,7 @@
   "id": "sangue-escuro-autoxmacros",
   "title": "Sangue Escuro - AutoxMacros",
   "description": "Gatilhos, condições e ações por blocos em português, pedidos ao Mestre e histórico de execuções. Auxiliar opcional para todas as expansões.",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "authors": [
     {
       "name": "Yob Warz",
@@ -38,8 +38,11 @@
       "tipo": "auxiliar"
     }
   },
-  "license": "LICENSE",
+  "license": "https://github.com/yobwarz/Dark-Blood-RPG-AutoxMacros/blob/main/LICENSE.md",
+  "readme": "https://github.com/yobwarz/Dark-Blood-RPG-AutoxMacros/blob/main/README.md",
+  "bugs": "https://github.com/yobwarz/Dark-Blood-RPG-AutoxMacros/issues",
+  "changelog": "https://github.com/yobwarz/Dark-Blood-RPG-AutoxMacros/releases",
   "url": "https://github.com/yobwarz/Dark-Blood-RPG-AutoxMacros",
   "manifest": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-AutoxMacros/main/module.json",
-  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-AutoxMacros/v0.1.0/dist/sangue-escuro-autoxmacros.zip"
+  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-AutoxMacros/v0.1.2/dist/sangue-escuro-autoxmacros.zip"
 }
